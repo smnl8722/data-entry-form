@@ -1,0 +1,1 @@
+all entry can have
